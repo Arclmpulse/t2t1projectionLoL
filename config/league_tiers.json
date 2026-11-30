@@ -1,0 +1,1388 @@
+{
+  "_metadata": {
+    "description": "Mapping of (league, year) -> Tier for the LoL 2014-2026 analytics pipeline.",
+    "valid_tiers": [
+      "Tier 1",
+      "Tier 2",
+      "International",
+      "Exclude"
+    ],
+    "instructions": "Review suggested tiers below and adjust any (league, year) assignment as needed. Re-running 01_ingest_audit.py preserves your edits unless --overwrite-tiers is passed."
+  },
+  "league_tiers": {
+    "AC": {
+      "region": "Unknown",
+      "years": {
+        "2024": "Exclude",
+        "2026": "Exclude"
+      }
+    },
+    "AL": {
+      "region": "EMEA",
+      "years": {
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "AL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude"
+      }
+    },
+    "AM": {
+      "region": "Unknown",
+      "years": {
+        "2026": "Exclude"
+      }
+    },
+    "AOL": {
+      "region": "Unknown",
+      "years": {
+        "2021": "Exclude"
+      }
+    },
+    "ASCI": {
+      "region": "Asia",
+      "years": {
+        "2022": "Tier 2",
+        "2023": "Tier 2"
+      }
+    },
+    "ASI": {
+      "region": "INTL",
+      "years": {
+        "2025": "International"
+      }
+    },
+    "Asia Master": {
+      "region": "Asia",
+      "years": {
+        "2025": "Tier 2"
+      }
+    },
+    "BIG": {
+      "region": "NA",
+      "years": {
+        "2019": "Exclude",
+        "2020": "Exclude",
+        "2021": "Exclude"
+      }
+    },
+    "BL": {
+      "region": "EMEA",
+      "years": {
+        "2020": "Tier 2",
+        "2021": "Tier 2"
+      }
+    },
+    "BM": {
+      "region": "EMEA",
+      "years": {
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2"
+      }
+    },
+    "BRCC": {
+      "region": "BR",
+      "years": {
+        "2017": "Tier 2",
+        "2018": "Tier 2",
+        "2019": "Tier 2",
+        "2020": "Tier 2"
+      }
+    },
+    "CBLOL": {
+      "region": "BR",
+      "years": {
+        "2015": "Tier 1",
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1",
+        "2019": "Tier 1",
+        "2020": "Tier 1",
+        "2021": "Tier 1",
+        "2022": "Tier 1",
+        "2023": "Tier 1",
+        "2024": "Tier 1",
+        "2026": "Tier 1"
+      }
+    },
+    "CBLOL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2015": "Exclude",
+        "2016": "Exclude",
+        "2017": "Exclude",
+        "2018": "Exclude",
+        "2026": "Exclude"
+      }
+    },
+    "CBLOLA": {
+      "region": "BR",
+      "years": {
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2"
+      }
+    },
+    "CCWS": {
+      "region": "Unknown",
+      "years": {
+        "2026": "Exclude"
+      }
+    },
+    "CD": {
+      "region": "BR",
+      "years": {
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "CD Qualifier": {
+      "region": "Unknown",
+      "years": {
+        "2025": "Exclude",
+        "2026": "Exclude"
+      }
+    },
+    "CDF": {
+      "region": "EMEA",
+      "years": {
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude"
+      }
+    },
+    "CISC": {
+      "region": "CIS",
+      "years": {
+        "2017": "Tier 2",
+        "2018": "Tier 2"
+      }
+    },
+    "CK": {
+      "region": "KR",
+      "years": {
+        "2016": "Tier 2",
+        "2017": "Tier 2",
+        "2018": "Tier 2",
+        "2019": "Tier 2",
+        "2020": "Tier 2"
+      }
+    },
+    "CLS": {
+      "region": "LATAM",
+      "years": {
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1"
+      }
+    },
+    "CT": {
+      "region": "EMEA",
+      "years": {
+        "2019": "Exclude",
+        "2020": "Exclude",
+        "2021": "Exclude",
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude"
+      }
+    },
+    "CU": {
+      "region": "NA",
+      "years": {
+        "2020": "Exclude",
+        "2021": "Exclude"
+      }
+    },
+    "DCGI": {
+      "region": "Unknown",
+      "years": {
+        "2026": "Exclude"
+      }
+    },
+    "DCup": {
+      "region": "CN",
+      "years": {
+        "2016": "Exclude",
+        "2017": "Exclude",
+        "2018": "Exclude",
+        "2019": "Exclude",
+        "2020": "Exclude",
+        "2021": "Exclude",
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude",
+        "2026": "Exclude"
+      }
+    },
+    "DDH": {
+      "region": "LATAM",
+      "years": {
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2"
+      }
+    },
+    "DL": {
+      "region": "EMEA",
+      "years": {
+        "2020": "Tier 2",
+        "2021": "Tier 2"
+      }
+    },
+    "EBL": {
+      "region": "EMEA",
+      "years": {
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "EBL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2025": "Exclude",
+        "2026": "Exclude"
+      }
+    },
+    "EBLPA": {
+      "region": "Unknown",
+      "years": {
+        "2022": "Exclude",
+        "2024": "Exclude"
+      }
+    },
+    "EGL": {
+      "region": "NA",
+      "years": {
+        "2021": "Exclude"
+      }
+    },
+    "EL": {
+      "region": "LATAM",
+      "years": {
+        "2022": "Tier 2",
+        "2023": "Tier 2"
+      }
+    },
+    "EM": {
+      "region": "EMEA",
+      "years": {
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "EPL": {
+      "region": "EMEA",
+      "years": {
+        "2023": "Exclude",
+        "2024": "Exclude"
+      }
+    },
+    "ESLOL": {
+      "region": "EMEA",
+      "years": {
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2"
+      }
+    },
+    "ESLOL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude"
+      }
+    },
+    "EU CS": {
+      "region": "EMEA",
+      "years": {
+        "2014": "Tier 2",
+        "2015": "Tier 2",
+        "2016": "Tier 2",
+        "2017": "Tier 2"
+      }
+    },
+    "EU LCS": {
+      "region": "EMEA",
+      "years": {
+        "2014": "Tier 1",
+        "2015": "Tier 1",
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1"
+      }
+    },
+    "EUM": {
+      "region": "EMEA",
+      "years": {
+        "2018": "Tier 2",
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2"
+      }
+    },
+    "EWC": {
+      "region": "INTL",
+      "years": {
+        "2024": "International",
+        "2025": "International",
+        "2026": "International"
+      }
+    },
+    "FST": {
+      "region": "INTL",
+      "years": {
+        "2025": "International",
+        "2026": "International"
+      }
+    },
+    "GL": {
+      "region": "LATAM",
+      "years": {
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2"
+      }
+    },
+    "GLL": {
+      "region": "EMEA",
+      "years": {
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2"
+      }
+    },
+    "GLL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude"
+      }
+    },
+    "GLLPA": {
+      "region": "EMEA",
+      "years": {
+        "2022": "Exclude",
+        "2024": "Exclude"
+      }
+    },
+    "GPL": {
+      "region": "SEA",
+      "years": {
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1"
+      }
+    },
+    "GSG": {
+      "region": "Unknown",
+      "years": {
+        "2021": "Exclude"
+      }
+    },
+    "HC": {
+      "region": "EMEA",
+      "years": {
+        "2020": "Exclude",
+        "2021": "Exclude",
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude",
+        "2026": "Exclude"
+      }
+    },
+    "HLL": {
+      "region": "EMEA",
+      "years": {
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "HM": {
+      "region": "EMEA",
+      "years": {
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "HM Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude"
+      }
+    },
+    "HW": {
+      "region": "EMEA",
+      "years": {
+        "2021": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude",
+        "2026": "Exclude"
+      }
+    },
+    "IC": {
+      "region": "EMEA",
+      "years": {
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude"
+      }
+    },
+    "IEM": {
+      "region": "INTL",
+      "years": {
+        "2015": "International",
+        "2016": "International",
+        "2017": "International"
+      }
+    },
+    "IGNIS": {
+      "region": "Unknown",
+      "years": {
+        "2024": "Exclude"
+      }
+    },
+    "IWCI": {
+      "region": "INTL",
+      "years": {
+        "2016": "International"
+      }
+    },
+    "KeSPA": {
+      "region": "KR",
+      "years": {
+        "2015": "Exclude",
+        "2016": "Exclude",
+        "2017": "Exclude",
+        "2018": "Exclude",
+        "2019": "Exclude",
+        "2020": "Exclude",
+        "2021": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude"
+      }
+    },
+    "KeSPA Cup": {
+      "region": "Unknown",
+      "years": {
+        "2026": "Exclude"
+      }
+    },
+    "LAS": {
+      "region": "KR",
+      "years": {
+        "2020": "Exclude",
+        "2021": "Exclude",
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude",
+        "2026": "Exclude"
+      }
+    },
+    "LCK": {
+      "region": "KR",
+      "years": {
+        "2015": "Tier 1",
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1",
+        "2019": "Tier 1",
+        "2020": "Tier 1",
+        "2021": "Tier 1",
+        "2022": "Tier 1",
+        "2023": "Tier 1",
+        "2024": "Tier 1",
+        "2025": "Tier 1",
+        "2026": "Tier 1"
+      }
+    },
+    "LCKC": {
+      "region": "KR",
+      "years": {
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "LCL": {
+      "region": "CIS",
+      "years": {
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1",
+        "2019": "Tier 1",
+        "2020": "Tier 1",
+        "2021": "Tier 1",
+        "2022": "Tier 1"
+      }
+    },
+    "LCO": {
+      "region": "OCE",
+      "years": {
+        "2021": "Tier 1",
+        "2022": "Tier 1",
+        "2023": "Tier 1",
+        "2024": "Tier 2"
+      }
+    },
+    "LCP": {
+      "region": "APAC",
+      "years": {
+        "2025": "Tier 1",
+        "2026": "Tier 1"
+      }
+    },
+    "LCP Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2025": "Exclude",
+        "2026": "Exclude"
+      }
+    },
+    "LCS": {
+      "region": "NA",
+      "years": {
+        "2015": "Tier 1",
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1",
+        "2019": "Tier 1",
+        "2020": "Tier 1",
+        "2021": "Tier 1",
+        "2022": "Tier 1",
+        "2023": "Tier 1",
+        "2024": "Tier 1",
+        "2026": "Tier 1"
+      }
+    },
+    "LCS Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2026": "Exclude"
+      }
+    },
+    "LCSA": {
+      "region": "NA",
+      "years": {
+        "2018": "Tier 2",
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2"
+      }
+    },
+    "LDL": {
+      "region": "CN",
+      "years": {
+        "2018": "Tier 2",
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2"
+      }
+    },
+    "LEC": {
+      "region": "EMEA",
+      "years": {
+        "2015": "Tier 1",
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1",
+        "2019": "Tier 1",
+        "2020": "Tier 1",
+        "2021": "Tier 1",
+        "2022": "Tier 1",
+        "2023": "Tier 1",
+        "2024": "Tier 1",
+        "2025": "Tier 1",
+        "2026": "Tier 1"
+      }
+    },
+    "LES": {
+      "region": "EMEA",
+      "years": {
+        "2026": "Tier 2"
+      }
+    },
+    "LES Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2026": "Exclude"
+      }
+    },
+    "LFL": {
+      "region": "EMEA",
+      "years": {
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "LFL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2021": "Exclude",
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude",
+        "2026": "Exclude"
+      }
+    },
+    "LFL2": {
+      "region": "EMEA",
+      "years": {
+        "2021": "Exclude",
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude"
+      }
+    },
+    "LFL2 Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude"
+      }
+    },
+    "LGL": {
+      "region": "Unknown",
+      "years": {
+        "2019": "Exclude"
+      }
+    },
+    "LHE": {
+      "region": "LATAM",
+      "years": {
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2"
+      }
+    },
+    "LIT": {
+      "region": "EMEA",
+      "years": {
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "LIT Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2024": "Exclude"
+      }
+    },
+    "LJL": {
+      "region": "JP",
+      "years": {
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1",
+        "2019": "Tier 1",
+        "2020": "Tier 1",
+        "2021": "Tier 1",
+        "2022": "Tier 1",
+        "2023": "Tier 1",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "LJLA": {
+      "region": "JP",
+      "years": {
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2"
+      }
+    },
+    "LJLCS": {
+      "region": "JP",
+      "years": {
+        "2016": "Tier 2",
+        "2018": "Tier 2"
+      }
+    },
+    "LLA": {
+      "region": "LATAM",
+      "years": {
+        "2019": "Tier 1",
+        "2020": "Tier 1",
+        "2021": "Tier 1",
+        "2022": "Tier 1",
+        "2023": "Tier 1",
+        "2024": "Tier 1"
+      }
+    },
+    "LLA Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2022": "Exclude"
+      }
+    },
+    "LLN": {
+      "region": "LATAM",
+      "years": {
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1"
+      }
+    },
+    "LMF": {
+      "region": "LATAM",
+      "years": {
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2"
+      }
+    },
+    "LMS": {
+      "region": "APAC",
+      "years": {
+        "2015": "Tier 1",
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1",
+        "2019": "Tier 1"
+      }
+    },
+    "LPL": {
+      "region": "CN",
+      "years": {
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1",
+        "2019": "Tier 1",
+        "2020": "Tier 1",
+        "2021": "Tier 1",
+        "2022": "Tier 1",
+        "2023": "Tier 1",
+        "2024": "Tier 1",
+        "2025": "Tier 1",
+        "2026": "Tier 1"
+      }
+    },
+    "LPLOL": {
+      "region": "EMEA",
+      "years": {
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "LPLOL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude"
+      }
+    },
+    "LRN": {
+      "region": "LATAM",
+      "years": {
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "LRN Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2024": "Exclude"
+      }
+    },
+    "LRS": {
+      "region": "LATAM",
+      "years": {
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "LRS Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2024": "Exclude"
+      }
+    },
+    "LSPL": {
+      "region": "CN",
+      "years": {
+        "2016": "Tier 2",
+        "2017": "Tier 2"
+      }
+    },
+    "LTA": {
+      "region": "Americas",
+      "years": {
+        "2025": "Tier 1"
+      }
+    },
+    "LTA N": {
+      "region": "NA",
+      "years": {
+        "2025": "Tier 1"
+      }
+    },
+    "LTA N Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2025": "Exclude"
+      }
+    },
+    "LTA S": {
+      "region": "BR/LATAM",
+      "years": {
+        "2025": "Tier 1"
+      }
+    },
+    "LTA S Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2025": "Exclude"
+      }
+    },
+    "LVP SL": {
+      "region": "EMEA",
+      "years": {
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2"
+      }
+    },
+    "LVP SL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude"
+      }
+    },
+    "MSC": {
+      "region": "INTL",
+      "years": {
+        "2020": "International"
+      }
+    },
+    "MSI": {
+      "region": "INTL",
+      "years": {
+        "2015": "International",
+        "2016": "International",
+        "2017": "International",
+        "2018": "International",
+        "2019": "International",
+        "2021": "International",
+        "2022": "International",
+        "2023": "International",
+        "2024": "International",
+        "2025": "International",
+        "2026": "International"
+      }
+    },
+    "NA CS": {
+      "region": "NA",
+      "years": {
+        "2014": "Tier 2",
+        "2015": "Tier 2",
+        "2016": "Tier 2",
+        "2017": "Tier 2"
+      }
+    },
+    "NA LCS": {
+      "region": "NA",
+      "years": {
+        "2014": "Tier 1",
+        "2015": "Tier 1",
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1"
+      }
+    },
+    "NACL": {
+      "region": "NA",
+      "years": {
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "NACL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude"
+      }
+    },
+    "NASG": {
+      "region": "NA",
+      "years": {
+        "2017": "Exclude",
+        "2018": "Exclude",
+        "2019": "Exclude",
+        "2020": "Exclude",
+        "2021": "Exclude"
+      }
+    },
+    "NERD": {
+      "region": "Unknown",
+      "years": {
+        "2021": "Exclude"
+      }
+    },
+    "NEST": {
+      "region": "CN",
+      "years": {
+        "2020": "Exclude"
+      }
+    },
+    "NEXO": {
+      "region": "EMEA",
+      "years": {
+        "2020": "Exclude",
+        "2021": "Exclude",
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude"
+      }
+    },
+    "NL": {
+      "region": "EMEA",
+      "years": {
+        "2026": "Exclude"
+      }
+    },
+    "NLC": {
+      "region": "EMEA",
+      "years": {
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "NLC Aurora Open": {
+      "region": "Unknown",
+      "years": {
+        "2022": "Exclude",
+        "2024": "Exclude"
+      }
+    },
+    "NLC Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude"
+      }
+    },
+    "OCS": {
+      "region": "OCE",
+      "years": {
+        "2016": "Tier 2",
+        "2017": "Tier 2",
+        "2018": "Tier 2",
+        "2019": "Tier 2",
+        "2020": "Tier 2"
+      }
+    },
+    "OGN": {
+      "region": "KR",
+      "years": {
+        "2015": "Tier 1"
+      }
+    },
+    "OPL": {
+      "region": "OCE",
+      "years": {
+        "2015": "Tier 1",
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1",
+        "2019": "Tier 1",
+        "2020": "Tier 1"
+      }
+    },
+    "OPL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2015": "Exclude",
+        "2016": "Exclude",
+        "2017": "Exclude",
+        "2018": "Exclude"
+      }
+    },
+    "OTBLX": {
+      "region": "EMEA",
+      "years": {
+        "2020": "Exclude",
+        "2021": "Exclude"
+      }
+    },
+    "PCL": {
+      "region": "APAC",
+      "years": {
+        "2023": "Tier 2",
+        "2024": "Tier 2"
+      }
+    },
+    "PCS": {
+      "region": "APAC",
+      "years": {
+        "2020": "Tier 1",
+        "2021": "Tier 1",
+        "2022": "Tier 1",
+        "2023": "Tier 1",
+        "2024": "Tier 1",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "PGC": {
+      "region": "NA",
+      "years": {
+        "2022": "Exclude"
+      }
+    },
+    "PGN": {
+      "region": "EMEA",
+      "years": {
+        "2018": "Tier 2",
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2"
+      }
+    },
+    "PGN Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2022": "Exclude",
+        "2023": "Exclude"
+      }
+    },
+    "PRM": {
+      "region": "EMEA",
+      "years": {
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "PRM Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude",
+        "2026": "Exclude"
+      }
+    },
+    "PRMP": {
+      "region": "EMEA",
+      "years": {
+        "2022": "Exclude",
+        "2024": "Exclude",
+        "2025": "Exclude"
+      }
+    },
+    "RCL": {
+      "region": "NA",
+      "years": {
+        "2020": "Exclude",
+        "2021": "Exclude"
+      }
+    },
+    "RL": {
+      "region": "EMEA",
+      "years": {
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "ROL": {
+      "region": "EMEA",
+      "years": {
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "ROL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2026": "Exclude"
+      }
+    },
+    "Riot": {
+      "region": "INTL",
+      "years": {
+        "2020": "Exclude"
+      }
+    },
+    "SL (LATAM)": {
+      "region": "LATAM",
+      "years": {
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2"
+      }
+    },
+    "SLO": {
+      "region": "EMEA",
+      "years": {
+        "2018": "Tier 2",
+        "2019": "Tier 2",
+        "2020": "Tier 2"
+      }
+    },
+    "TAL": {
+      "region": "TR",
+      "years": {
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2"
+      }
+    },
+    "TCL": {
+      "region": "TR",
+      "years": {
+        "2015": "Tier 1",
+        "2016": "Tier 1",
+        "2017": "Tier 1",
+        "2018": "Tier 1",
+        "2019": "Tier 1",
+        "2020": "Tier 1",
+        "2021": "Tier 1",
+        "2022": "Tier 1",
+        "2023": "Tier 2",
+        "2024": "Tier 2",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "TCL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2015": "Exclude",
+        "2016": "Exclude",
+        "2017": "Exclude",
+        "2018": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude",
+        "2026": "Exclude"
+      }
+    },
+    "TCS": {
+      "region": "NA",
+      "years": {
+        "2018": "Exclude"
+      }
+    },
+    "TPL": {
+      "region": "TR",
+      "years": {
+        "2015": "Tier 2",
+        "2016": "Tier 2",
+        "2017": "Tier 2"
+      }
+    },
+    "TSC": {
+      "region": "TR",
+      "years": {
+        "2024": "Exclude"
+      }
+    },
+    "UGP": {
+      "region": "NA",
+      "years": {
+        "2021": "Exclude"
+      }
+    },
+    "UKLC": {
+      "region": "EMEA",
+      "years": {
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2"
+      }
+    },
+    "UL": {
+      "region": "EMEA",
+      "years": {
+        "2018": "Tier 2",
+        "2019": "Tier 2",
+        "2020": "Tier 2",
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2",
+        "2024": "Tier 2"
+      }
+    },
+    "UL Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2019": "Exclude",
+        "2020": "Exclude",
+        "2021": "Exclude",
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude"
+      }
+    },
+    "UPL": {
+      "region": "NA",
+      "years": {
+        "2020": "Exclude",
+        "2021": "Exclude",
+        "2022": "Exclude"
+      }
+    },
+    "USP": {
+      "region": "EMEA",
+      "years": {
+        "2022": "Exclude",
+        "2023": "Exclude",
+        "2024": "Exclude"
+      }
+    },
+    "VCS": {
+      "region": "VN",
+      "years": {
+        "2018": "Tier 1",
+        "2019": "Tier 1",
+        "2020": "Tier 1",
+        "2021": "Tier 1",
+        "2022": "Tier 1",
+        "2023": "Tier 1",
+        "2024": "Tier 1",
+        "2025": "Tier 2",
+        "2026": "Tier 2"
+      }
+    },
+    "VCS Promotion": {
+      "region": "Unknown",
+      "years": {
+        "2023": "Exclude"
+      }
+    },
+    "VL": {
+      "region": "LATAM",
+      "years": {
+        "2021": "Tier 2",
+        "2022": "Tier 2",
+        "2023": "Tier 2"
+      }
+    },
+    "WLDs": {
+      "region": "INTL",
+      "years": {
+        "2014": "International",
+        "2015": "International",
+        "2016": "International",
+        "2017": "International",
+        "2018": "International",
+        "2019": "International",
+        "2020": "International",
+        "2021": "International",
+        "2022": "International",
+        "2023": "International",
+        "2024": "International",
+        "2025": "International",
+        "2026": "International"
+      }
+    },
+    "WLRQ": {
+      "region": "Unknown",
+      "years": {
+        "2026": "Exclude"
+      }
+    },
+    "WSCI": {
+      "region": "INTL",
+      "years": {
+        "2026": "Tier 2"
+      }
+    }
+  }
+}
